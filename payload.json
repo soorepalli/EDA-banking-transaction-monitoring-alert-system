@@ -1,0 +1,9 @@
+{
+    "transaction_id": "TXN982345",
+    "account_id": "ACC100023",
+    "amount": 5000.00,
+    "type": "ATM_WITHDRAWAL",
+    "location": "Hyderabad",
+    "timestamp": "2025-07-24T10:25:00Z"
+  }
+  
